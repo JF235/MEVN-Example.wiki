@@ -15,6 +15,7 @@
 ## Pré-condições
 
 - Banco de dados dos usuários
+- Banco de dados das viagens
 - Script para inserir usuário com permissão "admin"
 - Página inicial e header de Admin
 
