@@ -1,4 +1,4 @@
-# Caso de Uso 2: Login
+# Caso de Uso 3: Gerenciamento de Usuários
 
 ## Atribuição
 
