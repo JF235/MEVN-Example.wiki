@@ -1,0 +1,21 @@
+# Caso de Uso 4: Gerenciamento de Viagens
+
+## Atribuição
+
+- João Felipe (174140)
+
+## Diagrama de Estado
+
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/caa6b7d4-462f-4a43-9597-2dec9cfb18c1" width="50%">
+
+## Design das Interfaces Gráficas
+
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/6ca7229d-ece7-4779-aa0d-42b47d16825e" width="50%">
+
+## Pré-condições
+
+- Banco de dados dos usuários
+- Script para inserir usuário com permissão "admin"
+- Página inicial e header de Admin
+
+## Design do Banco de Dados
