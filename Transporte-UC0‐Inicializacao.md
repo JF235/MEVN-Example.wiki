@@ -14,13 +14,9 @@ A base da interface gráfica inicial é mostrada a seguir. O exemplo mostra a vi
 
 <img src="https://github.com/JF235/MEVN-Example/assets/60894946/8c2016d8-9bbb-4370-b8f3-753c9f6b8b36" width="50%">
 
-## Pré-condições
-
 Para a realização completa desse caso de uso, serão necessários usuários com permissões distintas, para a inicialização de diferentes interfaces.
 
 - Banco de dados dos usuários
 - Script para inserir um usuário no banco de dados
 - Os componentes Vue que representam os headers de cada página
 - *Opcional*: Caso de uso de "Gerenciamento de Usuários"
-
-## Design do Banco de Dados
