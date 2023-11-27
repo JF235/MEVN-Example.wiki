@@ -35,3 +35,9 @@ Os dois serviços apresentam um mesmo diagrama com diferença na interface `comp
 - Usuário com permissão "user"
 
 ## Design do Banco de Dados
+
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/8d83fc15-028d-4ffe-8ff0-995cb39eb2b5" width="50%">
+
+## Repertório de Objetos
+
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/75663a3a-844f-49f9-a1d2-ac42654e38f9" width="50%">
