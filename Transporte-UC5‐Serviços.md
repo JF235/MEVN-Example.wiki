@@ -1,10 +1,12 @@
-# Caso de Uso 4: Gerenciamento de Viagens
+# Caso de Uso 5: Serviços
 
 ## Atribuição
 
 - João Felipe (174140)
 
 ## Diagrama de Estado
+
+Os dois serviços apresentam um mesmo diagrama com diferença na interface `compraPassagem` e `solicitacaoEntrega`
 
 <img src="https://github.com/JF235/MEVN-Example/assets/60894946/a137f2b5-1f56-429e-878c-35d8cf199ba7" width="80%">
 
@@ -20,7 +22,7 @@
 
 3. Compra de Passagem
 
-<img src="https://github.com/JF235/MEVN-Example/assets/60894946/09c9227f-21df-4c73-96d6-b5f4ed429db2" width="50%">
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/549c70fd-57aa-4aaa-8431-d99f35547dab" width="50%">
 
 4. Pagamento
 
