@@ -6,7 +6,7 @@
 
 ## Diagrama de Estado
 
-<img src="https://github.com/JF235/MEVN-Example/assets/60894946/c5a92036-082b-41be-8d84-e4405b1907fb" width="50%">
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/9c7d0085-18cf-4d4d-8a03-f197b08c6a54" width="50%">
 
 ## Design das Interfaces Gráficas
 
