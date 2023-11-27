@@ -16,7 +16,13 @@
 
 - Banco de dados dos usuários
 - Banco de dados das viagens
-- Script para inserir usuário com permissão "admin"
+- Usuário com permissão admin (script ou caso de uso de gerenciamento de usuários)
 - Página inicial e header de Admin
 
 ## Design do Banco de Dados
+
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/8d83fc15-028d-4ffe-8ff0-995cb39eb2b5" width="50%">
+
+## Repertório de Objetos
+
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/1e0f8f64-952a-443a-8f88-365e74b35d10" width="50%">
