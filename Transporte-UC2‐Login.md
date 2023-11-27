@@ -20,3 +20,5 @@
 - _Opcional_: Caso de uso de "Gerenciamento de Usuários"
 
 ## Design do Banco de Dados
+
+## Repertório de Objetos
