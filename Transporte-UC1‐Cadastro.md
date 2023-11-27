@@ -17,8 +17,12 @@
 - Caso de uso de Inicialização
 - Header de usuário não autenticado
 - Banco de dados dos usuários
-- Página de Login (login.html)
+- Página de Login
 
 ## Design do Banco de Dados
 
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/94d61956-b859-4406-a256-a928cf5c6763" width="50%">
+
 ## Repertório de Objetos
+
+<img src="https://github.com/JF235/MEVN-Example/assets/60894946/b090e28c-f137-43fd-abf1-eca1c39c3427" width="50%">
